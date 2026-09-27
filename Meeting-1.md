@@ -1,6 +1,9 @@
 Date: August 19, 2026, 4:00 PM - Online
+
 Attendance: Everyone 
+
 Absent: None
+
 Note Taker: Yasmeen 
 
 * Finding a Product Owner (PO)
