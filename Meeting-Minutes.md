@@ -23,9 +23,10 @@ Next Meeting:
 September 1 — Discuss and finalize the project proposal 
 
 # Meeting 2
-Date - September 1, 2026 @ 12:00 - 1:00 PM
-Attendance: Everyone except Omar
+Date: September 1, 2026, 12:00 - 1:00 PM  
+Attendance: Everyone except Omar  
 Note Taker: Yasmeen
+
 Discussion & Decisions
 
 * Discussed the Capstone ideas by reviewing the document.
