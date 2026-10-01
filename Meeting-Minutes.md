@@ -9,7 +9,7 @@ Note taker:
 
 Minutes:  
 
-Next Meeting:   
+Next Meeting:      
 
 ## Meeting Minute 1    
 
@@ -32,12 +32,12 @@ Dmitrii Cazacu - 40314501
 Note taker: Yasmeen Adi   
   
 **Minutes:**   
-1. Finding a Product Owner (PO)
+**1. Finding a Product Owner (PO)**
 
 - Considering a TA or someone within our domain
 - Responsibilities: attend meetings, agree on scope/work for each iteration
 
-2.Project Idea Selection
+**2.Project Idea Selection**
 
 - Discussed some ideas that teammates suggested (see the document ).
 - No final decision made yet — we need more research  
