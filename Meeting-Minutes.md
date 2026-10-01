@@ -2,8 +2,8 @@
 
 ## Format:   
 Meeting # — Date — Time   
-Attendance: people’s names  
-Absent: <people’s names>  
+Attendance: Students’s names  
+Absent: Student’s names   
 Note taker:  
 
 Minutes:  
