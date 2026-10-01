@@ -1,11 +1,11 @@
 # Meeting 1 
 
-## Format: 
-Meeting # — Date — Time 
-Attendance: people’s names
-Absent: <people’s names>
-Note taker:
+## Format:   
+Meeting # — Date — Time   
+Attendance: people’s names  
+Absent: <people’s names>  
+Note taker:  
 
-Minutes:
+Minutes:  
 
-Next Meeting: 
+Next Meeting:   
