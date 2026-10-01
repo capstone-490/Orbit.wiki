@@ -23,11 +23,13 @@ August 19 2026 @4:00 PM - Online
 - Khujista Faqiri - 40249541   
 - Nicole Antoun - 40284018   
 - Omar Ghazaly - 40280795  
-- Ange Ella Akaliza  - 40270048      
+- Ange Ella Akaliza  - 40270048    
+
+    
 **Absent:**   
 Team wasn't full yet we were missing            
-Owen Jorgensen - 40227851   
-Dmitrii Cazacu - 40314501  
+- Owen Jorgensen - 40227851   
+- Dmitrii Cazacu - 40314501  
 
 Note taker: Yasmeen Adi   
   
