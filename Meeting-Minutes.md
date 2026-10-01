@@ -11,19 +11,22 @@ Minutes:
 
 Next Meeting:   
 
-## Meeting Minute 1  
-August 19 2026 @4:00 PM - Online
-Attendance: 
-Yasmeen Adi - 40223656    
-Sara Rezene Habte - 40224677      
-Kristi Doce - 40155592   
-Aidana Abdybaeva - 40281501  
-Khujista Faqiri - 40249541   
-Nicole Antoun 	- 40284018   
-Omar Ghazaly - 40280795  
-Ange Ella Akaliza  - 40270048      
-Absent: Team wasn't full yet            
- Owen Jorgensen - 40227851   
+## Meeting Minute 1    
+
+August 19 2026 @4:00 PM - Online  
+
+**Attendance:**   
+- Yasmeen Adi - 40223656    
+- Sara Rezene Habte - 40224677      
+- Kristi Doce - 40155592   
+- Aidana Abdybaeva - 40281501  
+- Khujista Faqiri - 40249541   
+- Nicole Antoun - 40284018   
+- Omar Ghazaly - 40280795  
+- Ange Ella Akaliza  - 40270048      
+**Absent:**   
+Team wasn't full yet we were missing            
+Owen Jorgensen - 40227851   
 Dmitrii Cazacu - 40314501  
 
 Note taker: Yasmeen Adi   
@@ -44,5 +47,5 @@ Note taker: Yasmeen Adi
 - Research and evaluate which project idea is the strongest fit  
 - prepare to compare options at the next meeting   
  
-**Next Meeting: **  
+**Next Meeting:**    
 September 1 — Discuss and finalize the project proposal  
