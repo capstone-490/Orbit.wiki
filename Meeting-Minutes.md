@@ -31,7 +31,7 @@ Team wasn't full yet we were missing
 - Owen Jorgensen - 40227851   
 - Dmitrii Cazacu - 40314501  
 
-Note taker: Yasmeen Adi   
+**Note taker:** Yasmeen Adi   
   
 **Minutes:**   
 **1. Finding a Product Owner (PO)**
