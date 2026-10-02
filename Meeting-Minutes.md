@@ -8,6 +8,8 @@ Note taker:
 
 Minutes:  
 
+Next Minutes:  
+
 Next Meeting:      
 
 ## Meeting Minute 1    
@@ -95,4 +97,35 @@ Proposal deadline: September 6, 2026.
 -to review the proposal and then submit it to the professor.   
 
 **Next Meeting:**   
-- Sunday, September 6, 2026
+- Sunday, September 6, 2026  
+
+## Meeting Minutes 3   
+September 8 @12:00 - 12:27 pm 
+Attendees: Everyone except Ella and Nicole 
+Absent: we were still missing:   
+- Owen Jorgensen       
+- Dmitrii Cazacu    
+
+**Note Taker:** Yasmeen Adi   
+  
+ **Minutes:**    
+- We communicated with the stakeholder and are waiting for his response (it is the company that Aidiana sent in the discord server).
+- We need extra 2 members to complete our team
+**Project Proposal task split:**  
+- Steven is doing description part
+- Khujista is doing competitors part
+- Kristi is doing innovation part
+- Yasmeen is doing risks part
+- Sara is doing description of companies part
+
+- Deadline to finish the proposal is Sep 13!! Hard Deadline then we will send it by email to Dr.Rodrigos.
+- Will do a Poll to choose the project name  
+- Tech we might use is React native and Python. (will make a final decision once the project gets approved).  
+- Will start the implementation as soon as the project gets approved.
+
+**Next Minutes:**    
+- Everyone: Please write your names, IDs and emails on the project proposal document that Yasmeen Sent on discord document channel   
+- Finalize the proposal and send  
+
+**Next Meeting:**  
+- sep 17 @ 7pm-7:30pm
