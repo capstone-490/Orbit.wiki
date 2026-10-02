@@ -1,4 +1,3 @@
-# Meeting 1 
 
 ## Format:   
 Meeting #
