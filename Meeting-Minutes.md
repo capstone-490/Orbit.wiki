@@ -120,8 +120,9 @@ we were still missing:
   
  **Minutes:**    
 - We communicated with the stakeholder and are waiting for his response (it is the company that Aidiana sent in the discord server).
-- We need extra 2 members to complete our team
-**Project Proposal task split:**  
+- We need extra 2 members to complete our team  
+
+**Project Proposal task split:**    
 - Steven is doing description part
 - Khujista is doing competitors part
 - Kristi is doing innovation part
