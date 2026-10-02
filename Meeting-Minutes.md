@@ -6,13 +6,13 @@ Attendance: Student’s names
 Absent: Student’s names   
 Note taker:  
 
-Minutes:  
+Meeting Minutes#:  
 
 Next Minutes:  
 
 Next Meeting:      
 
-## Meeting Minute 1    
+## Meeting Minutes 1    
 
 August 19 2026 @4:00 -4:30 PM - Online  
 
@@ -138,4 +138,32 @@ we were still missing:
 - Finalize the proposal and send  
 
 **Next Meeting:**  
-- sep 17 @ 7pm-7:30pm
+- sep 17 @ 7pm-7:30pm   
+
+## Meeting Minutes 4  
+Meeting minutes - 17 sep 17 @ 7pm-7:30pm  
+Attendance and Absent wasn't mentioned by the note taker):   
+Note Taker: Steven
+
+
+**Minutes:** 
+- Already have an idea that has potential stakeholder (Platform for Financial Advisors)  
+- The application is like an assistant in order to help the advisors with their tasks (meetings, client communication, reminders, documents, etc.)  
+- This is a safe option as the stake holder has already agreed to do it  
+- The chosen stakeholder has given her story on how she's having a hard time on her paperwork  
+- She's very interested in working with us to make this application work  
+- Aidana has a connection with the government company that has a problem that needs to be solved  
+- This connection is very good for us as this company has potential to have our proposal to be approved  
+- We're only waiting for their response and their idea for the project  
+- First priority is Khujista's idea, but if Aidana's connection replies and we like their idea, then we would proceed with the latter idea.  
+- Khujista and Aidana are doing description part  
+- Yasmeen is doing the risk part  
+- Nicole and Kristi are working on Competitors part  
+- Dimitri and Sara are working on Novelty part  
+- Other people who don't have parts, they can clean the proposal with checking the paragraphs, writing, etc.    
+
+Next Minutes:    
+- Finalize financial advisor proposal and send it     
+
+**Next Meeting:**    
+  - September 19 2026    
