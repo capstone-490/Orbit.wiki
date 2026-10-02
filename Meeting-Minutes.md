@@ -100,7 +100,7 @@ Proposal deadline: September 6, 2026.
 - Sunday, September 6, 2026  
 
 ## Meeting Minutes 3   
-September 8 @12:00 - 12:27 pm   
+September 8 @12:00 - 12:27 pm  - Online   
 **Attendees:**   
 - Yasmeen Adi       
 - Sara Rezene Habte      
@@ -141,9 +141,9 @@ we were still missing:
 - sep 17 @ 7pm-7:30pm   
 
 ## Meeting Minutes 4  
-Meeting minutes - 17 sep 17 @ 7pm-7:30pm  
-Attendance and Absent wasn't mentioned by the note taker):   
-Note Taker: Steven
+sep 17 @ 7pm-7:30pm - online 
+**Attendance and Absence:**  Not mentioned     
+**Note Taker:** Steven
 
 
 **Minutes:** 
@@ -166,4 +166,35 @@ Next Minutes:
 - Finalize financial advisor proposal and send it     
 
 **Next Meeting:**    
-  - September 19 2026    
+  - September 19 2026   
+
+   ## Meeting Minutes 5  
+sept 19 @ 9:30pm- 10:25pm  - Online  
+**Attendance:**  
+- Dmitrii
+- Khujista
+ - Ella 
+- Kristi 
+- Owen 
+- Omar   
+**Absence:**  
+- Yasmeen   
+- Nicole  
+- Aidana  
+- Sara  
+- Steven  
+  
+**Note Taker:** Ella  
+
+**Minutes:**      
+Tackle problems that the prof brought up about our proposal by Sunday sept 20th night:  
+• get stakeholder to sign agreement  
+• fix risk section and add the client privacy issue  
+• explain technical difficulty that our app will tackle that other apps haven’t tackled in detail  
+
+**Next Minutes: **   
+- Finalize the proposal based on professor's recommendation   
+
+**Next Meeting:**   
+  September 24 2026   
+ 
