@@ -100,11 +100,21 @@ Proposal deadline: September 6, 2026.
 - Sunday, September 6, 2026  
 
 ## Meeting Minutes 3   
-September 8 @12:00 - 12:27 pm 
-Attendees: Everyone except Ella and Nicole 
-Absent: we were still missing:   
-- Owen Jorgensen       
-- Dmitrii Cazacu    
+September 8 @12:00 - 12:27 pm   
+**Attendees:**   
+- Yasmeen Adi       
+- Sara Rezene Habte      
+- Steven Lennox Dy           
+- Kristi Doce     
+- Aidana Abdybaeva      
+- Khujista Faqiri      
+- Omar Ghazaly       
+**Absent:**     
+- Nicole Antoun       
+- Ange Ella Akaliza      
+we were still missing:     
+- Owen Jorgensen         
+- Dmitrii Cazacu      
 
 **Note Taker:** Yasmeen Adi   
   
@@ -117,7 +127,6 @@ Absent: we were still missing:
 - Kristi is doing innovation part
 - Yasmeen is doing risks part
 - Sara is doing description of companies part
-
 - Deadline to finish the proposal is Sep 13!! Hard Deadline then we will send it by email to Dr.Rodrigos.
 - Will do a Poll to choose the project name  
 - Tech we might use is React native and Python. (will make a final decision once the project gets approved).  
