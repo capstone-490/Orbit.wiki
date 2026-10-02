@@ -15,20 +15,20 @@ Next Meeting:
 August 19 2026 @4:00 PM - Online  
 
 **Attendance:**   
-- Yasmeen Adi - 40223656    
-- Sara Rezene Habte - 40224677      
-- Kristi Doce - 40155592   
-- Aidana Abdybaeva - 40281501  
-- Khujista Faqiri - 40249541   
-- Nicole Antoun - 40284018   
-- Omar Ghazaly - 40280795  
-- Ange Ella Akaliza  - 40270048    
+- Yasmeen Adi   
+- Sara Rezene Habte    
+- Kristi Doce 
+- Aidana Abdybaeva  
+- Khujista Faqiri  
+- Nicole Antoun 
+- Omar Ghazaly  
+- Ange Ella Akaliza    
 
     
 **Absent:**   
 Team wasn't full yet we were missing            
-- Owen Jorgensen - 40227851   
-- Dmitrii Cazacu - 40314501  
+- Owen Jorgensen   
+- Dmitrii Cazacu 
 
 **Note taker:** Yasmeen Adi   
   
