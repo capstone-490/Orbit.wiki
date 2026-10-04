@@ -166,7 +166,7 @@ sep 17 @ 7pm-7:30pm - online
 - Dimitri and Sara are working on Novelty part  
 - Other people who don't have parts, they can clean the proposal with checking the paragraphs, writing, etc.    
 
-Next Minutes:    
+**Next Minutes:**    
 - Finalize financial advisor proposal and send it     
 
 **Next Meeting:**    
@@ -223,6 +223,8 @@ Owen
 **Absence:**        
 Omar       
 
+**Note Taker:**  Yasmeen   
+
 
 **Minutes:**        
 - We will do an update channel on discord so everyone write what he/she did so this way we know everyone's progress    
@@ -235,7 +237,7 @@ Omar
 - For backend we will use python  
 - More research of what AI we will use? Fast API was recommended    
 
-**Task splitting: split work to smaller groups for each tasks **  
+**Task splitting: split work to smaller groups for each tasks**  
 This iteration:   
 - Repo setup( project setup, readme file, license(THIS WEEK), all issues and user stories, Wiki): Sara, Aidana, Khujista    
  - Models: domain model,architecture diagram, class diagram, use case diagram, (ERD) and personas: Yasmeen, Ella, Owen  
