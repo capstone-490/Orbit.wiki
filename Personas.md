@@ -19,14 +19,14 @@ Daniel is a master student who has never worked with a financial advisor but his
 
 Sophi is a young independent financial advisor with ~ 25 active clients who's trying to mange her work by herself without an assistant.  
 
-<img width="750" height="550" alt="image" src="https://github.com/user-attachments/assets/9d48c4b7-55ce-419d-b10a-04f88ae366f0" />  
+<img width="750" height="570" alt="image" src="https://github.com/user-attachments/assets/9d48c4b7-55ce-419d-b10a-04f88ae366f0" />  
 
 
 ## Persona 4:  Michel Gagnon - Financial Advisor  
 
 Michel is a senior financial advisor working in TD Bank with more than 20 years of experience.  
 
-<img width="750" height="550" alt="image" src="https://github.com/user-attachments/assets/eac2856a-1bab-4e34-9014-2f94c6d6f37a" />  
+<img width="750" height="570" alt="image" src="https://github.com/user-attachments/assets/eac2856a-1bab-4e34-9014-2f94c6d6f37a" />  
 
 
  
