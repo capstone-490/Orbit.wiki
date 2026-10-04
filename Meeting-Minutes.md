@@ -259,5 +259,53 @@ This iteration:
 - Friday sept 25 at 6: 00 pm     
 
 **Next Team Meeting:**     
-- Sunday sept 27th at 8:00 pm   
+- Sunday sept 27th at 8:00 pm     
+
+
+ ## Meeting Minutes 7      
+September 25 @ 6:00 - 7:10 pm - online      
  
+**Attendance:**         
+Khujista     
+Sara          
+Ella     
+Aidana     
+Nicole    
+Yasmeen    
+Kristi   
+Omar    
+      
+
+**Absence:**        
+Dmitri  
+Owen  
+Steven       
+
+**Note Taker:**  Nicole     
+
+
+**Minutes:**     
+
+* Nayiri explained her background and what she deals with. She uses Google Meets for meeting with her clients. All links sent to each client are separate. Calendar: google calendar. One Drive which stores all documents for minimum 5 years. Notes are not organized: phone, laptop, everywhere. 
+* Requests from the Advisor: Personal Storage. Have “to do tasks” on a page.
+* Issues she faces: Can’t find which document for clients are missing. Client reminders are done manually, except for google meets reminders that are already done automatically. After sessions with clients, notes are sent to the clients which are preferred to be automated. Follow-ups can also be automated.
+* Some clients prefer social media (instagram), email, LinkedIn, and iMessage for reminders and communication with the Advisor. Platform for Communication depends on the client’s preferences.
+* Financial Needs Analysis sessions with clients: Advisor gets all data from clients. Next sessions are more personal where the advisor gives financial suggestions. Education sessions should not include AI because personal information are shared between client and advisor.  
+* Every 4-6 months, the Advisor does follow-ups to clients. Portfolio Reviews, discussions about new financial goals, etc.
+* Financial Advisors takes  hours learning and staying up to date with new financial tools.
+* Portfolios, Signatures (DocuSign platform -> Google platform) from each clients are all inside the Advisor’s laptop: excels, pdf, word. All documents are stored personally.
+* Past the education sessions, the platform should be used.
+* Danger: AI should not access personal data from clients.
+* Ideal workflow for Advisor: have everything on 1 platform. Follow-ups are super essentials: colourful, contains details of each clients with their contact info, the last things spoken with them, etc.
+* Preferred to have colors personalization for our app ( Advisor: baby pink, white) 
+* Mobile app is interesting.
+* Big disadvantage with Google: separate link for each clients and each event. Preferred to have 1 link that includes a page with many different links for each available events to book for next sessions where clients can choose from.  
+
+**Next Minutes:**  
+- Show the stakeholder the app mockups and get her feedback.  
+
+**Next Meeting Stakeholder Meeting:**    
+- Friday oct 2nd @ 6:00 pm.  
+
+**Next Team Meeting:**  
+- Sunday Sept 27 @8:00 pm.  
