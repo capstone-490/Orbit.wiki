@@ -371,6 +371,9 @@ Discussion about our stakeholder needs:
 - Show updated mockups to our stakeholder.    
 - Review her feedback in the Team meeting.   
 
+**Next Stakeholder Meeting:**  
+Friday Oct 2nd @6:00 pm  
+
 **Next Team Meeting:**  
 - Right after stakeholder meeting.  
 - Another planned in person meeting will be held on Monday Oct 5th @ 5:30 pm - Concordia Library.  
