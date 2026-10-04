@@ -1,19 +1,19 @@
 Welcome to the Orbit wiki!   
 
-[[ 01.Budget ]]  
-[[ Deployment ]]  
-[[ Diversity Statement ]]  
-[[ Economic Impact ]] 
-[[ Infrastructure & Tools ]]  
-[[ Iteration & Release Notes ]]   
-[[ Legal & Ethical Issues  ]]
-[[ Meeting Minutes ]]  
-[[ Missing Knowledge & Independent Learning ]]  
-[[ Naming Conventions  ]]  
-[[ Performance  ]]   
-[[ Personas  ]]  
-[[ Project Risks ]]  
-[[ Retrospective ]]
+[[ 1. Budget ]]  
+[[ 2. Deployment ]]  
+[[ 3. Diversity Statement ]]  
+[[ 4. Economic Impact ]] 
+[[ 5. Infrastructure & Tools ]]  
+[[ 6. Iteration & Release Notes ]]   
+[[ 7. Legal & Ethical Issues  ]]
+[[ 8. Meeting Minutes ]]  
+[[ 9. Missing Knowledge & Independent Learning ]]  
+[[ 10. Naming Conventions  ]]  
+[[ 11. Performance  ]]   
+[[ 12. Personas  ]]  
+[[ 13. Project Risks ]]  
+[[ 14. Retrospective ]]
  
  
 
