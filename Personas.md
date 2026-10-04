@@ -11,7 +11,7 @@ Olivia is a marketing manager who's planning to save money with her partner and 
 
 Daniel is a master student who has never worked with a financial advisor but his goal is to save money.    
  
-<img width="750" height="550" alt="image" src="https://github.com/user-attachments/assets/78bdba2c-1507-40f1-998e-f018af42c71b" />
+<img width="720" height="550" alt="image" src="https://github.com/user-attachments/assets/78bdba2c-1507-40f1-998e-f018af42c71b" />
   
   
 
