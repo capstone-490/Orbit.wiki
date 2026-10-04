@@ -309,3 +309,70 @@ Steven
 
 **Next Team Meeting:**  
 - Sunday Sept 27 @8:00 pm.  
+
+
+## Meeting Minutes 8  
+Sunday sept 27 @ 8:00 - 9:15pm - Online    
+
+ 
+**Attendance:**    
+Dmitri       
+Khujista       
+Sara       
+Steven       
+Aidana       
+Nicole      
+Yasmeen       
+Kristi    
+Omar       
+       
+
+**Absence:**        
+Owen  
+Ella
+ 
+
+   
+**Note Taker:**  Khujista     
+
+
+**Minutes:**   
+Discussion about our stakeholder needs:      
+
+- Priorities:   
+1. Focus on Nayiri’s highest-priority features first: follow-ups and meeting notes.  
+2. Aim for one main feature per sprint.  
+3. Finalize features and get Nayiri’s sign-off by Friday.  
+
+- Features  
+1. Dashboard: One centralized, GitHub-style homepage with lanes for follow-ups, upcoming tasks, etc.  
+2. Booking: One booking link integrated with Google Calendar/Calendly. Refer to the professor's website for ideas.  
+3. Client portal/library: Orbit will not store client or compliance documents.  
+4. Meeting notes: Explore meeting agents for meetings happening outside Orbit while prioritizing security.  
+5. Customization: Advisor dashboard customization is a nice-to-have.  
+6. Email drafting: Not a current priority.  
+
+- Technical:   
+1. Browser-based application with the backend hosted on a server.  
+2. Set up the database from scratch; likely PostgreSQL. Investigate whether Supabase/managed services are acceptable.  
+3. Avoid external AI models where possible and add a security layer.  
+4. Research synthetic data generation and how it will be used.  
+5. Use Python 3.14.  
+6. Dimitri will prepare a Docker setup README.  
+7. ER diagram → next iteration (possibly since we do not have the DB set up yet).  
+8. Consider separate architecture/class diagrams for each feature.
+  
+- Mock-ups: 
+1. Update the Orbit logo.  
+2. Refine mock-ups using GitHub and existing designs as references.  
+3. Have mock-ups ready for Nayiri’s approval.  
+
+**Next Minutes:**  
+- Show updated mockups to our stakeholder.    
+- Review her feedback in the Team meeting.   
+
+**Next Team Meeting:**  
+- Right after stakeholder meeting.  
+- Another planned in person meeting will be held on Monday Oct 5th @ 5:30 pm - Concordia Library.  
+      
+    
