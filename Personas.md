@@ -24,7 +24,7 @@ Sophi is a young independent financial advisor with ~ 25 active clients who's tr
 
 ## Persona 4:  Michel Gagnon - Financial Advisor  
 
-Michel is a senior financial advisor working in TD Bank with more than 20 years of experience.  
+Michel is a senior financial advisor working in TD Bank with more than 30 years of experience.  
 
 <img width="750" height="570" alt="image" src="https://github.com/user-attachments/assets/eac2856a-1bab-4e34-9014-2f94c6d6f37a" />  
 
