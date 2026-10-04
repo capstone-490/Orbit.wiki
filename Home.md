@@ -1,6 +1,6 @@
 Welcome to the Orbit wiki!   
 
-[[ Budget ]]  
+[[ 01.Budget ]]  
 [[ Deployment ]]  
 [[ Diversity Statement ]]  
 [[ Economic Impact ]] 
@@ -13,7 +13,7 @@ Welcome to the Orbit wiki!
 [[ Performance  ]]   
 [[ Personas  ]]  
 [[ Project Risks ]]  
-[[ Retrospectives ]]
+[[ Retrospective ]]
  
  
 
