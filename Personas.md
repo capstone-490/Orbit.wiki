@@ -2,7 +2,8 @@
  
 Olivia is a marketing manager who's planning to save money with her partner and buy a new home.  
   
-<img width="720" height="550" alt="image" src="https://github.com/user-attachments/assets/c7530796-e233-4213-8d7d-47860dd384df" />  
+<img width="750" height="550" alt="image" src="https://github.com/user-attachments/assets/30097d5e-0ba1-4bdd-94a2-488c68d84902" />
+ 
 
 
 
