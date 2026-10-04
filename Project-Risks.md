@@ -1,11 +1,10 @@
 This section describes the most important risks and how we will mitigate them. These are risks related to our Project idea (Orbit - AI assistant tool for financial advisors), NOT general software engineering risks.
 
-**1- There are high concerns raised regarding data privacy, security and regulatory compliance since Orbit is dealing with sensitive financial data in an AMF-regulated environment. Inadequate privacy and security controls could expose client information and result in non compliance with Quebec’s Law 25.** 
+# **1- There are high concerns raised regarding data privacy, security and regulatory compliance since Orbit is dealing with sensitive financial data in an AMF-regulated environment. Inadequate privacy and security controls could expose client information and result in non compliance with Quebec’s Law 25.** 
 
-**_Mitigation: _**
-- Development:
-***
- To avoid dealing with actual client financial data, we will mock up fake synthetic client profiles using a fake-data library (e.g. [Faker.js](http://faker.js/)) with realistic- matching data structures agreed upon Nayiri, but have no actual client data. 
+_**Mitigation:**_  
+
+- _**Development:**_ To avoid dealing with actual client financial data, we will mock up fake synthetic client profiles using a fake-data library (e.g. [Faker.js](http://faker.js/)) with realistic- matching data structures agreed upon Nayiri, but have no actual client data.   
 
 Real-world design: The production architecture will be designed to minimize clients personal and sensitive information to AI components. Automated PII masking will be applied at runtime to all AI interactions, where client-identifiable data is masked before reaching the AI model. 
 
