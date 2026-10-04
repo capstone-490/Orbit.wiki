@@ -28,7 +28,7 @@ August 19 2026 @4:00 -4:30 PM - Online
 - Ange Ella Akaliza    
 
     
-**Absent:**   
+**Absence:**   
 Team wasn't full yet we were missing            
 - Owen Jorgensen   
 - Dmitrii Cazacu 
@@ -69,7 +69,7 @@ September 1st 2026 @12:00 - 1:00 PM - Online
 - Nicole Antoun   
 - Ange Ella Akaliza     
 
-**Absent:**    
+**Absence:**    
 - Omar Ghazaly    
 Team wasn't full we were missing:    
 - Owen Jorgensen       
@@ -108,8 +108,10 @@ September 8 @12:00 - 12:27 pm  - Online
 - Kristi Doce     
 - Aidana Abdybaeva      
 - Khujista Faqiri      
-- Omar Ghazaly       
-**Absent:**     
+- Omar Ghazaly  
+
+       
+**Absence:**       
 - Nicole Antoun       
 - Ange Ella Akaliza      
 we were still missing:     
@@ -141,8 +143,10 @@ we were still missing:
 - sep 17 @ 7pm-7:30pm   
 
 ## Meeting Minutes 4  
-sep 17 @ 7pm-7:30pm - online 
+sep 17 @ 7pm-7:30pm - online   
+
 **Attendance and Absence:**  Not mentioned     
+  
 **Note Taker:** Steven
 
 
@@ -169,15 +173,18 @@ Next Minutes:
   - September 19 2026   
 
    ## Meeting Minutes 5  
-sept 19 @ 9:30pm- 10:25pm  - Online  
+sept 19 @ 9:30pm- 10:25pm  - Online    
+
 **Attendance:**  
 - Dmitrii
 - Khujista
  - Ella 
 - Kristi 
 - Owen 
-- Omar   
-**Absence:**  
+- Omar  
+
+   
+**Absence:**    
 - Yasmeen   
 - Nicole  
 - Aidana  
@@ -196,5 +203,59 @@ Tackle problems that the prof brought up about our proposal by Sunday sept 20th 
 - Finalize the proposal based on professor's recommendation   
 
 **Next Meeting:**   
-  September 24 2026   
+  September 24 2026    
+
+## Meeting Minutes 6     
+September 24 @ 6:00 - 6:51 pm - online      
+ 
+**Attendance:**    
+Dmitri     
+Khujista     
+Sara     
+Steven     
+Ella     
+Aidana     
+Nicole    
+Yasmeen    
+Kristi     
+Owen       
+
+**Absence:**        
+Omar       
+
+
+**Minutes:**        
+- We will do an update channel on discord so everyone write what he/she did so this way we know everyone's progress    
+- We are thinking of sending a google doc to Nayiri of what features she wants us to add and she can tell us what tools she needs. Khujista will send it on discord and team members should review it .    
+- Nicole looked up the MIT license and posted a link of what it is     
+- Khujista prepared a sprint plan to look it up and follow it for each iteration and release.    
+- We need to make more research of how to setup our Database( because we are using fake data)  and setting up  backend (Docker setup)    
+**Tech stack we will use is:**   
+- react(frontend)  for web because we will implement web version as a startup  
+- For backend we will use python  
+- More research of what AI we will use? Fast API was recommended    
+
+**Task splitting: split work to smaller groups for each tasks **  
+This iteration:   
+- Repo setup( project setup, readme file, license(THIS WEEK), all issues and user stories, Wiki): Sara, Aidana, Khujista    
+ - Models: domain model,architecture diagram, class diagram, use case diagram, (ERD) and personas: Yasmeen, Ella, Owen  
+- Mockups: Nicole, Steven, [Yasmeen & Khujista can help].  
+- CI and testing,  sonarqube (Deployment plan)  :  Omar and Kristi  
+- Docker: Dmitri, Nicole can help  
+- Retrospectives: Kristi    
+
+- We can do a channel for each group on discord so everyone can  communicate (Yasmeen will do it)    
+
+**Action items:**     
+ - EVERYONE- sign the opt out form(Name and ID), fill github registration form, and setup MIT  
+- Constant Meeting every sunday: 8:00 pm, if something urgent we can arrange for a quick Meeting.    
+
+**Next Minutes:**  
+- updates on work progress of each task     
+
+**Next stakeholder meeting:**   
+- Friday sept 25 at 6: 00 pm     
+
+**Next Team Meeting:**     
+- Sunday sept 27th at 8:00 pm   
  
