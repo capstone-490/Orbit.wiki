@@ -1,4 +1,4 @@
-# ** This section describes the most important risks and how we will mitigate them. These are risks related to our Project idea (Orbit - AI assistant tool for financial advisors), NOT general software engineering risks.**
+# **This section describes the most important risks and how we will mitigate them. These are risks related to our Project idea (Orbit - AI assistant tool for financial advisors), NOT general software engineering risks.**
 
 **1- There are high concerns raised regarding data privacy, security and regulatory compliance since Orbit is dealing with sensitive financial data in an AMF-regulated environment. Inadequate privacy and security controls could expose client information and result in non compliance with Quebec’s Law 25.** 
 
