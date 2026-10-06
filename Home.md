@@ -15,7 +15,7 @@ Welcome to the Orbit wiki!
 [[ 13. Project Risks ]]    
 [[ 14. Retrospective ]]    
 [[ 15. Security ]]  
-[[ 16. System Architecture ]]  
+[[ 16. System Architecture and Class Diagrams ]]  
 [[ 17. Testing & Continuous Integration ]]  
 [[ 18. UI Mockups ]]  
 [[ 19. User Consent & License Agreement ]]  
