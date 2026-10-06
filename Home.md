@@ -13,7 +13,12 @@ Welcome to the Orbit wiki!
 [[ 11. Performance  ]]     
 [[ 12. Personas  ]]    
 [[ 13. Project Risks ]]    
-[[ 14. Retrospective ]]  
+[[ 14. Retrospective ]]    
+[[ 15. Security ]]  
+[[ 16. System Architecture ]]  
+[[ 17. Testing & Continuous Integration ]]  
+[[ 18. UI Mockups ]]  
+[[ 19. User Consent & License Agreement ]]  
  
  
 
