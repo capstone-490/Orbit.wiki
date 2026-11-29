@@ -45,4 +45,12 @@
 [[ 22. UI Mockups ]]
 
 
+***
+
+## Grades
+
+[Grades](https://liveconcordia.sharepoint.com/:f:/t/SOEN490CapstoneF26-W27/IgBKiWADORUpTIEH8by0kPEqAZVNcAwH3CVUCoZG13Y1iNo?e=Jodbvp)
+
+You must log in using your Concordia credentials.
+
 
